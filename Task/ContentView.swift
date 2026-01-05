@@ -1,20 +1,3 @@
-//
-//  ContentView.swift
-//  Task
-//
-//  MVVM Layer: View (Root)
-//  Purpose: Main container view with tab-based navigation
-//
-//  This is the root view of the application, providing:
-//  - Tab bar navigation between features
-//  - Dependency injection for child views
-//  - Environment setup (location manager, color scheme)
-//
-//  Dependency Injection:
-//  - Uses DependencyContainer.shared for all dependencies
-//  - Creates ViewModels via factory methods
-//  - Injects LocationManager as environment object
-//
 
 import SwiftUI
 import SwiftData
